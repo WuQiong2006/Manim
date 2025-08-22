@@ -1,0 +1,26 @@
+from manim import *
+class title(Scene):
+    def construct(self):
+        t1=Text("一、引子")
+        t21=Text("二、顺藤摸瓜 善用")
+        t22=Text("类比",color=YELLOW)
+        t2=VGroup(t21,t22).arrange(RIGHT, buff=0.1)
+        t31=Text("三、逆藤寻花 大胆")
+        t32=Text("假设",color=RED)
+        t3=VGroup(t31,t32).arrange(RIGHT, buff=0.1)
+        t41=Text("四、没有藤怎么办？")
+        t42=Text("自己种",color=BLUE)
+        t43=Text("一棵")
+        t4=VGroup(t41,t42,t43).arrange(RIGHT, buff=0.1)
+        t51=Text("五、")
+        t52=Text("严谨",color=GREEN)
+        t53=Text("的证明")
+        t5=VGroup(t51,t52,t53).arrange(RIGHT, buff=0.1)
+        t61=Text("六、简单")
+        t62=Text("应用",color=ORANGE)
+        t6=VGroup(t61,t62).arrange(RIGHT, buff=0.1)
+        for t in [t1,t2,t3,t4,t5,t6]:
+            t.scale(1.5)
+            self.play(Write(t))
+            self.wait(2)
+            self.play(FadeOut(t))
